@@ -1,1 +1,1 @@
-Devops Minidegree Program by School of Devops
+Devops Minidegree is a self paced, comprehensive certification based training program by School of Devops
