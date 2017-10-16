@@ -1,0 +1,2 @@
+* Puppet Outline
+* Chef Outline
