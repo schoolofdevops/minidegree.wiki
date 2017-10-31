@@ -5,10 +5,10 @@ Session 2  : AMA (Ask Me Anything) / Q&A Sessions
 Session 3  : AMA, Mini Project    
 
 
-| Module | Session 1 | Session 2 | Session 3 |  
+| Module  |  Session 1  |  Session 2  |  Session 3  |  
 | :-------- | :-------- | :-------- |  
-| Docker  | -- | -- | -- |  
-| Puppet  | --  | Nov 4 | Nov 11 |  
+| Docker  |   |   |   |  
+| Puppet  |    | Nov 4 | Nov 11 |  
 | AWS  | Nov 18 | Nov 25 | Dec 2 |  
 | CI/CD  | Dec 9 | Dec 16 | Dev 23 |  
 
