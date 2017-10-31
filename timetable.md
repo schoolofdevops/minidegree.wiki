@@ -1,8 +1,9 @@
 ### Time Table for Minidegree
 
-Session 1  : Introduction to the topic and course
-Session 2  : AMA (Ask Me Anything) / Q&A Sessions
-Session 3  : AMA, Mini Project  
+Session 1  : Introduction to the topic and course  
+Session 2  : AMA (Ask Me Anything) / Q&A Sessions  
+Session 3  : AMA, Mini Project    
+
 
 | Module | Session 1 | Session 2 | Session 3 |  
 | :-------- | :-------- | :-------- |  
